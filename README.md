@@ -16,6 +16,7 @@ itself without working through a library's internals.
 - [Project structure](#project-structure)
 - [Testing](#testing)
 - [Limitations](#limitations)
+- [License](#license)
 
 ## Getting started
 
@@ -195,3 +196,7 @@ python -m pytest
 - Scale the features (for example with `StandardScaler`) before using logistic
   regression, K-nearest neighbours, the SVM, the neural network, ridge, lasso
   or linear regression with gradient descent.
+
+## License
+
+Released under the [MIT License](LICENSE).
