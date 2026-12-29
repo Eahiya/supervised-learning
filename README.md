@@ -7,6 +7,11 @@ The code is written for learning: every model is short, self-explanatory and
 follows the same `fit` / `predict` interface, so you can read the algorithm
 itself without working through a library's internals.
 
+This is the first part of a series:
+**Supervised Learning** ·
+[Unsupervised Learning](https://github.com/Eahiya/unsupervised-learning) ·
+[Reinforcement Learning](https://github.com/Eahiya/reinforcement-learning)
+
 ## Contents
 
 - [Getting started](#getting-started)
