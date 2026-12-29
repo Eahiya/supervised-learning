@@ -10,7 +10,8 @@ itself without working through a library's internals.
 This is the first part of a series:
 **Supervised Learning** ·
 [Unsupervised Learning](https://github.com/Eahiya/unsupervised-learning) ·
-[Reinforcement Learning](https://github.com/Eahiya/reinforcement-learning)
+[Reinforcement Learning](https://github.com/Eahiya/reinforcement-learning) ·
+[Deep Learning](https://github.com/Eahiya/deep-learning)
 
 ## Contents
 
